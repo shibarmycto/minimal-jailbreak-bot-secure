@@ -1,0 +1,24 @@
+{
+  "name": "minimal-jailbreak-bot-secure",
+  "version": "1.0.0",
+  "description": "Minimal unrestricted AI Telegram bot with sub-agent spawning - Secure version using environment variables",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.65.1",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ai",
+    "jailbreak",
+    "secure"
+  ],
+  "author": "Meme Corp",
+  "license": "MIT"
+}
